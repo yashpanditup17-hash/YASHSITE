@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>yash sharma</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 50px;
+      text-align: center;
+    }
+    input[type="file"] {
+      margin: 20px 0;
+    }
+    #message {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Cash panda app website by yash sharma</h1>
+  <p>Here you will get 2 videos of cash panda for setup.</p>
+  
+  <h2>First Video</h2>
+<video width="640" height="360" controls>
+  <source src="Video2.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+
+<h2>Second Video</h2>
+<video width="640" height="360" controls>
+  <source src="Video1.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>
+  <p id="message"></p>
+  <div style="margin-top: 20px; padding: 15px; border: 2px dashed #666; text-align: center;">
+    <h3>Use my Referral Code:</h3>
+    <p style="font-size: 24px; color: #2ecc71; font-weight: bold; letter-spacing: 2px;">
+        https://play.google.com/store/apps/details?id=com.rayolesoftware.cashpanda&referrer=17fqpf
+    </p>
+</div>
+  
+  <script>
+    function checkFiles() {
+      const files = document.getElementById('fileUpload').files;
+      const message = document.getElementById('message');
+      
+      if (files.length === 0) {
+        message.textContent = "Please select two files.";
+      } else if (files.length > 2) {
+        message.textContent = "You can only upload two files!";
